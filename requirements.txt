@@ -1,0 +1,6 @@
+# Install the PyTorch family from the device-specific index shown in README.md.
+numpy==2.3.5
+joblib==1.4.2
+scikit-learn==1.6.1
+matplotlib==3.10.3
+Pillow==13.0.0
